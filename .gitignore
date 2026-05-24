@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data & Models (too large for git — use git-lfs or external storage)
+*.pth
+*.pt
+*.h5
+*.pkl
+data/
+stanford_cars/
+checkpoints/
+
+# Generated outputs
+*.png
+*.jpg
+*.jpeg
+content/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
